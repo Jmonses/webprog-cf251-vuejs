@@ -1,15 +1,16 @@
-.container {
+.wrap {
+  width: 100%;
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+.grid {
   display: grid;
-  grid-template-columns: auto auto auto;
-  grid-template-rows: 80px 200px;  
-  background-color: dodgerblue;
-  padding: 5px;
-  gap: 5px;  
+  grid-template-columns: repeat(12, 1fr);
+  gap: 2rem 1.75rem;
+  isolation: isolate;
 }
-.container div {
-  background-color: #f1f1f1;
-  color:#000;
-  padding: 10px;
-  font-size: 30px;
-  text-align: center;
-}
+
+.col-5 { grid-column: span 5; }
+.col-7 { grid-column: span 7; }
