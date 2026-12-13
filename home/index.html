@@ -1,21 +1,96 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vue Example</title>
-    <link rel="stylesheet" href="css/style.css">
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <title>Johnrei Monses | Personal Profile</title>
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+ <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+ <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500&family=Noto+Serif+KR:wght@600;900&display=swap" rel="stylesheet">
+ <link rel="stylesheet" href="css/grid.css">
+ <link rel="stylesheet" href="css/style.css">
+ <link rel="stylesheet" href="css/rwd.css">
+ <script src="js/myScript.js" defer></script>
 </head>
 <body>
 
-    <h1>Vue Example</h1>
+ <h1>Vue Example</h1>
+ <p>The message is taken from 'data' inside the Vue instance by writing {{ message }} inside the div with id="app".</p>
+ <div id="app">
+ <span>CSS AND JAVASCRIPT IN THEIR OWN FOLDER</span>
+ </div>
 
-    <p>The message is taken from 'data' inside the Vue instance by writing {{ message }} inside the div with id="app".</p>
+ <header class="hero">
+ <span class="hero__hangul" aria-hidden="true">아리랑</span>
+ <div class="wrap hero__inner">
+ <h1 class="hero__name">Johnrei Monses</h1>
+ <p class="hero__role">IT Student<br>Future Cybersecurity Professional</p>
+ </div>
+ </header>
 
-    <div id="app">
-        <span>CSS AND JAVASCRIPT IN THEIR OWN FOLDER</span>
-    </div>
+ <main class="wrap">
+ <section class="grid" aria-label="Profile">
+ <article class="strip col-7">
+ <h2>About Me</h2>
+ <p>Personal Profile Web Page</p>
+ </article>
+ <article class="strip col-5">
+ <h2>Education / Achievements</h2>
+ <p>Senior High School Graduate.</p>
+ </article>
+ <article class="strip col-5">
+ <h2>IT Experience</h2>
+ <p>No IT experience yet, but I have learned Java, CSS, HTML, and Python.</p>
+ </article>
+ <article class="strip col-7">
+ <h2>Hobbies &amp; Interests</h2>
+ <p>Playing games, sleeping, and exploring the world.</p>
+ </article>
+ </section>
 
-    <script src="js/script.js"></script>
+ <section class="songs" aria-labelledby="songs-title">
+ <h2 id="songs-title" class="section-title">Favorite Songs</h2>
+ <p class="section-note">Tap a song to open the player.</p>
+ <div class="songs__list">
+ <div class="song">
+ <button class="track" type="button" aria-expanded="false"
+ data-embed="track/20dAJsyno9ZoBLJtqgQnUI">
+ <span class="track__icon" aria-hidden="true"></span>
+ <span class="track__text">
+ <span class="track__title">Hooligan</span>
+ <span class="track__artist">BTS</span>
+ </span>
+ </button>
+ <div class="song__player" hidden></div>
+ </div>
+
+ <div class="song">
+ <button class="track" type="button" aria-expanded="false"
+ data-embed="track/4OtVQ2ZxS7yigIjGz5yKg1">
+ <span class="track__icon" aria-hidden="true"></span>
+ <span class="track__text">
+ <span class="track__title">Set Me Free</span>
+ <span class="track__artist">TWICE</span>
+ </span>
+ </button>
+ <div class="song__player" hidden></div>
+ </div>
+ </div>
+ </section>
+
+ <section class="gallery" aria-labelledby="gallery-title">
+ <h2 id="gallery-title" class="section-title">Picture Gallery</h2>
+ <figure class="frame">
+ <img src="images/Monsi.jfif" alt="Portrait of Johnrei Monses in a black suit">
+ <figcaption>Johnrei Monses</figcaption>
+ </figure>
+ </section>
+ </main>
+
+ <footer class="footer">
+ <p>&copy; <span id="year">2026</span> Johnrei Monses</p>
+ </footer>
+
+ <script src="js/script.js"></script>
 </body>
 </html>
