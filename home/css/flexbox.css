@@ -1,14 +1,15 @@
-.container2 {
-  display: flex;
-  flex-wrap: wrap;
-  background-color: DodgerBlue;
+@media (max-width: 760px) {
+  .grid { gap: 1.75rem; }
+  .col-5,
+  .col-7 { grid-column: 1 / -1; }
+
+  .songs__list { grid-template-columns: 1fr; }
+
+  .hero__role { font-size: 1rem; }
+  .strip { padding: 1.2rem 1.25rem 1.35rem; }
 }
 
-.container2 div {
-  background-color: #f1f1f1;
-  width: 100px;
-  margin: 10px;
-  padding: 10px;
-  text-align: center;  
-  font-size: 30px;
+@media (max-width: 420px) {
+  .track__title { font-size: 1.3rem; }
+  .frame img { max-width: 240px; }
 }
