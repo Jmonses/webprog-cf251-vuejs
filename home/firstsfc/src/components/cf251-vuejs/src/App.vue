@@ -1,7 +1,10 @@
 <template>
-  <h1>HELLO WORLD!</h1>
-  <h3>THIS IS NEW LINE</h3>
-  
+  <h1>Food</h1>
+  <food-item/>
+  <food-item2/>
 </template>
+
 <script></script>
-<style></style>
+
+<style>
+</style>
